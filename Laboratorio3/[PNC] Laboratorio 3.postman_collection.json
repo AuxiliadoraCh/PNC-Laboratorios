@@ -1,0 +1,630 @@
+{
+  "info": {
+    "_postman_id": "b247e8b5-3398-497a-b9f6-fb74fd070efe",
+    "name": "[PNC] Laboratorio 3",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "40115022"
+  },
+  "item": [
+    {
+      "name": "Crear un Espécimen",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"Bokoblin Plateado\",\r\n    \"region\": \"Montañas de Hebra\",\r\n    \"dangerLevel\": 85,\r\n    \"isFriendly\": false\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/specimens/create",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "specimens",
+            "create"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Crear un Espécimen",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\": \"Guardián Deteriorado\",\r\n    \"region\": \"Llanura de Hyrule\",\r\n    \"dangerLevel\": 70,\r\n    \"isFriendly\": false\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/specimens/create",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "specimens",
+                "create"
+              ]
+            }
+          },
+          "status": "Created",
+          "code": 201,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 20 Jun 2026 07:05:38 GMT"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=60"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"data\": {\n        \"id\": \"1eaaff56-6f9b-49a0-9a77-53c55dc93b6c\",\n        \"name\": \"Guardián Deteriorado\",\n        \"region\": \"Llanura de Hyrule\",\n        \"dangerLevel\": 70,\n        \"isFriendly\": false\n    },\n    \"message\": \"Specimen registered in Sheikah Slate\",\n    \"status\": 201,\n    \"time\": \"2026-06-20T01:05:38.4178474\",\n    \"uri\": \"/api/specimens/create\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Obtener Todos con Paginación",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/specimens/getAll?page=1&size=1&sortBy=dangerLevel&sortOrder=desc",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "specimens",
+            "getAll"
+          ],
+          "query": [
+            {
+              "key": "page",
+              "value": "1"
+            },
+            {
+              "key": "size",
+              "value": "1"
+            },
+            {
+              "key": "sortBy",
+              "value": "dangerLevel"
+            },
+            {
+              "key": "sortOrder",
+              "value": "desc"
+            }
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Obtener Todos con Paginación",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/specimens/getAll?page=1&size=1&sortBy=dangerLevel&sortOrder=desc",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "specimens",
+                "getAll"
+              ],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "1"
+                },
+                {
+                  "key": "size",
+                  "value": "1"
+                },
+                {
+                  "key": "sortBy",
+                  "value": "dangerLevel"
+                },
+                {
+                  "key": "sortOrder",
+                  "value": "desc"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 20 Jun 2026 07:07:22 GMT"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=60"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"data\": {\n        \"content\": [\n            {\n                \"id\": \"4ee0959e-c5d4-4dec-b953-2ad503c1fb2c\",\n                \"name\": \"Bokoblin Plateado\",\n                \"region\": \"Montañas de Hebra\",\n                \"dangerLevel\": 85,\n                \"isFriendly\": false\n            }\n        ],\n        \"last\": false,\n        \"pageNumber\": 1,\n        \"pageSize\": 1,\n        \"totalElements\": 4,\n        \"totalPages\": 4\n    },\n    \"message\": \"Hyrule census page loaded\",\n    \"status\": 200,\n    \"time\": \"2026-06-20T01:07:22.0660728\",\n    \"uri\": \"/api/specimens/getAll\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Obtener por ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/specimens/getBy/4ee0959e-c5d4-4dec-b953-2ad503c1fb2c",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "specimens",
+            "getBy",
+            "4ee0959e-c5d4-4dec-b953-2ad503c1fb2c"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Obtener por ID",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/specimens/getBy/4ee0959e-c5d4-4dec-b953-2ad503c1fb2c",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "specimens",
+                "getBy",
+                "4ee0959e-c5d4-4dec-b953-2ad503c1fb2c"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 20 Jun 2026 07:08:48 GMT"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=60"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"data\": {\n        \"id\": \"4ee0959e-c5d4-4dec-b953-2ad503c1fb2c\",\n        \"name\": \"Bokoblin Plateado\",\n        \"region\": \"Montañas de Hebra\",\n        \"dangerLevel\": 85,\n        \"isFriendly\": false\n    },\n    \"message\": \"Specimen data retrieved\",\n    \"status\": 200,\n    \"time\": \"2026-06-20T01:08:48.709457\",\n    \"uri\": \"/api/specimens/getBy/4ee0959e-c5d4-4dec-b953-2ad503c1fb2c\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Actualizar un Espécimen",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"Bokoblin Plateado\",\r\n    \"region\": \"Praderas de Faron\",\r\n    \"dangerLevel\": 10,\r\n    \"isFriendly\": true\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/specimens/update/4ee0959e-c5d4-4dec-b953-2ad503c1fb2c",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "specimens",
+            "update",
+            "4ee0959e-c5d4-4dec-b953-2ad503c1fb2c"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Actualizar un Espécimen",
+          "originalRequest": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\": \"Bokoblin Plateado\",\r\n    \"region\": \"Praderas de Faron\",\r\n    \"dangerLevel\": 10,\r\n    \"isFriendly\": true\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8080/api/specimens/update/4ee0959e-c5d4-4dec-b953-2ad503c1fb2c",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "specimens",
+                "update",
+                "4ee0959e-c5d4-4dec-b953-2ad503c1fb2c"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 20 Jun 2026 07:14:10 GMT"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=60"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"data\": {\n        \"id\": \"4ee0959e-c5d4-4dec-b953-2ad503c1fb2c\",\n        \"name\": \"Bokoblin Plateado\",\n        \"region\": \"Praderas de Faron\",\n        \"dangerLevel\": 10,\n        \"isFriendly\": true\n    },\n    \"message\": \"Specimen records updated\",\n    \"status\": 200,\n    \"time\": \"2026-06-20T01:14:09.9931515\",\n    \"uri\": \"/api/specimens/update/4ee0959e-c5d4-4dec-b953-2ad503c1fb2c\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Eliminar un Espécimen",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/specimens/delete/d5b183ae-ee40-47de-b5c4-45e5c952e6c0",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "specimens",
+            "delete",
+            "d5b183ae-ee40-47de-b5c4-45e5c952e6c0"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Eliminar un Espécimen",
+          "originalRequest": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/specimens/delete/d5b183ae-ee40-47de-b5c4-45e5c952e6c0",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "specimens",
+                "delete",
+                "d5b183ae-ee40-47de-b5c4-45e5c952e6c0"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 20 Jun 2026 07:15:27 GMT"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=60"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"data\": {\n        \"id\": \"d5b183ae-ee40-47de-b5c4-45e5c952e6c0\",\n        \"name\": \"Centaleón Blanco\",\n        \"region\": \"Cordillera de Hebra\",\n        \"dangerLevel\": 95,\n        \"isFriendly\": false\n    },\n    \"message\": \"Specimen removed from Sheikah database\",\n    \"status\": 200,\n    \"time\": \"2026-06-20T01:15:27.8044224\",\n    \"uri\": \"/api/specimens/delete/d5b183ae-ee40-47de-b5c4-45e5c952e6c0\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Probar el Control de Errores 404",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/specimens/getBy/00000000-0000-0000-0000-000000000000",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "specimens",
+            "getBy",
+            "00000000-0000-0000-0000-000000000000"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Probar el Control de Errores 404",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8080/api/specimens/getBy/00000000-0000-0000-0000-000000000000",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "specimens",
+                "getBy",
+                "00000000-0000-0000-0000-000000000000"
+              ]
+            }
+          },
+          "status": "Not Found",
+          "code": 404,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 20 Jun 2026 07:27:11 GMT"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=60"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"Specimen not found in Sheikah Slate records\",\n    \"status\": 404,\n    \"time\": \"2026-06-20\",\n    \"uri\": \"/api/specimens/getBy/00000000-0000-0000-0000-000000000000\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Error 404 al intentar Actualizar",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"Monstruo Inexistente\",\r\n    \"region\": \"Desierto Gerudo\",\r\n    \"dangerLevel\": 50,\r\n    \"isFriendly\": false\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/specimens/update/00000000-0000-0000-0000-000000000000",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "specimens",
+            "update",
+            "00000000-0000-0000-0000-000000000000"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Error 404 al intentar Eliminar",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:8080/api/specimens/delete/00000000-0000-0000-0000-000000000000",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "specimens",
+            "delete",
+            "00000000-0000-0000-0000-000000000000"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Error 404 al intentar Eliminar",
+          "originalRequest": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/specimens/delete/00000000-0000-0000-0000-000000000000",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "api",
+                "specimens",
+                "delete",
+                "00000000-0000-0000-0000-000000000000"
+              ]
+            }
+          },
+          "status": "Not Found",
+          "code": 404,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 20 Jun 2026 07:21:39 GMT"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=60"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"message\": \"Specimen not found in Sheikah Slate records\",\n    \"status\": 404,\n    \"time\": \"2026-06-20\",\n    \"uri\": \"/api/specimens/delete/00000000-0000-0000-0000-000000000000\"\n}"
+        }
+      ]
+    }
+  ]
+}
