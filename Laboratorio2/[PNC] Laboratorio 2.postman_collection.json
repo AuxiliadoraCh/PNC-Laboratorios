@@ -1,0 +1,131 @@
+{
+  "info": {
+    "_postman_id": "4e9b46f2-668b-454e-8326-e005acef3e9c",
+    "name": "[PNC] Laboratorio 2",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "40115022"
+  },
+  "item": [
+    {
+      "name": "Crear un Pirata",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Monkey D. Luffy\",\r\n  \"bounty\": 3000000000.0,\r\n  \"crew\": \"Piratas de Sombrero de Paja\",\r\n  \"isAlive\": true\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/pirates",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "pirates"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Obtener todos los Piratas",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/pirates",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "pirates"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Obtener un Pirata por ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/pirates/2866f7d6-d8ad-4870-9364-489a83cc3cf6",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "pirates",
+            "2866f7d6-d8ad-4870-9364-489a83cc3cf6"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Actualizar un Pirata",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Monkey D. Luffy\",\r\n  \"bounty\": 4000000000.0,\r\n  \"crew\": \"Piratas de Sombrero de Paja\",\r\n  \"isAlive\": true\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/pirates/2866f7d6-d8ad-4870-9364-489a83cc3cf6",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "pirates",
+            "2866f7d6-d8ad-4870-9364-489a83cc3cf6"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Eliminar un Pirata",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/pirates/2866f7d6-d8ad-4870-9364-489a83cc3cf6",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "pirates",
+            "2866f7d6-d8ad-4870-9364-489a83cc3cf6"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
